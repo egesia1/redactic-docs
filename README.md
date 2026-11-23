@@ -86,6 +86,7 @@ Redactic has a remote MCP server (`https://redactic.eu/mcp`). Setup: [AI assista
 - [Redactic on OMR Reviews](https://omr.com/en/reviews/product/redactic)
 - [Redactic on Brandfetch](https://brandfetch.com/redactic.eu)
 - [Redactic on DevHunt](https://devhunt.org/tool/redactic)
+- [Redactic on European Tech Map](https://europeantechmap.eu/company/redactic)
 - [Redactic on meid.media](https://meid.media/ki-links/automatisierung)
 - [Redactic on WebCatalog](https://webcatalog.io/en/apps/redactic)
 - [Redactic on AI Agents Directory](https://aiagentsdirectory.com/agent/redactic)
