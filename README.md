@@ -51,6 +51,7 @@ Redactic has a remote MCP server (`https://redactic.eu/mcp`). Setup: [AI assista
 - [Redactic on Software Advice](https://www.softwareadvice.com/product/788916-Redactic/)
 - [Redactic on Trustpilot](https://www.trustpilot.com/review/redactic.eu)
 - [Redactic on Startup Benchmarks](https://startupbenchmarks.com/product/redactic)
+- [Redactic on Legaltech Hub](https://www.legaltechnologyhub.com/vendors/redactic-by-ks-agents/)
 - [Redactic on Mapa LegalTech Polska](https://legaltechmap.pl/narzedzie/redactic)
 - [Redactic in the Legal Tech Verband Deutschland Toolfinder](https://www.legaltechverband.de/toolfinder/redactic/)
 - [Redactic on PromoteProject](https://www.promoteproject.com/startup/205607/redactic)
