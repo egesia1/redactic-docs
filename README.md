@@ -110,6 +110,7 @@ Redactic has a remote MCP server (`https://redactic.eu/mcp`). Setup: [AI assista
 - [Redactic on Hau AI](https://hau.xyz/products/redactic)
 - [Redactic on The Legal Wire's Legal Tech Map](https://thelegalwire.ai/legal-tech-map/)
 - [Redactic on the Chrome Web Store](https://chromewebstore.google.com/detail/redactic-anonymize-person/ckdbdoglimdkinddlgckfjgccjnljagl)
+- [Redactic on the App Store](https://apps.apple.com/it/app/redactic/id6841485886)
 - [Redactic on European Tech Map](https://europeantechmap.eu/company/redactic)
 - [Redactic on meid.media](https://meid.media/ki-links/automatisierung)
 - [Redactic on WebCatalog](https://webcatalog.io/en/apps/redactic)
