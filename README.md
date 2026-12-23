@@ -132,6 +132,10 @@ Redactic has a remote MCP server (`https://redactic.eu/mcp`). Setup: [AI assista
 - [Redactic on Logcla](https://logcla.com/pages/redactic)
 - [Redactic on Viesearch](https://viesearch.com/2agta/redactic-document-redaction-for-gdpr-and-ai)
 
+## Further reading
+
+- [Redaction before the prompt: how legal teams can use AI on client files](https://aijourn.com/redaction-before-the-prompt-how-legal-teams-can-use-ai-on-client-files/), guest article in The AI Journal
+
 ## Cited in
 
 - [Platzi course "Ciberseguridad e IA en el trabajo": data and risks in Latin America](https://platzi.com/cursos/ciberseguridad-ia-trabajo/datos-riesgo-latam/), citing the Redactic shadow AI statistics
